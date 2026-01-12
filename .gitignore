@@ -1,0 +1,21 @@
+# Node modules
+node_modules/
+
+# Hardhat files
+cache/
+artifacts/
+
+# Environment variables (Sensitive data)
+.env
+
+# Coverage reports
+coverage/
+coverage.json
+
+# Typechain (if used)
+typechain/
+typechain-types/
+
+# General
+.DS_Store
+Thumbs.db

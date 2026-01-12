@@ -1,0 +1,23 @@
+student:
+  name: "surya swaritha yelamanchili" 
+  github_handle: "swaritha"  
+
+project:
+  name: "UUPS Upgradeable TokenVault"
+  description: "A production-grade upgradeable vault implementing V1 (Fees), V2 (Yield/Pause), and V3 (Timelock) using the UUPS pattern."
+
+deployment:
+  network: "localhost"
+  proxy_address: "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0"
+  implementation_v1: "Auto-detected by Hardhat Upgrades"
+  implementation_v2: "Auto-detected by Hardhat Upgrades"
+  implementation_v3: "Auto-detected by Hardhat Upgrades"
+
+features_implemented:
+  - "UUPS Proxy Pattern"
+  - "Storage Gap Management (50 slots)"
+  - "Secure Initialization (_disableInitializers)"
+  - "Role-Based Access Control (Admin, Upgrader, Pauser)"
+  - "V1: Deposit Fees (Basis Points)"
+  - "V2: Time-based Yield Calculation"
+  - "V3: Two-step Withdrawal Pattern"
